@@ -16,6 +16,7 @@
 - **Architecture** · MVVM, Clean Architecture, modular architecture with Tuist
 - **Apple Frameworks** · URLSession, WebKit, WatchConnectivity
 - **Tooling** · XCTest, GitHub Actions & fastlane for CI/CD
+- **AI-Assisted Development** · Codex for implementation and code review, custom AGENTS.md instructions and reusable review skills
 
 ## Personal & Team Projects
 
