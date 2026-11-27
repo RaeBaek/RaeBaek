@@ -25,13 +25,9 @@
 - **BestWish** · Team Lead & iOS Developer  
   A shopping wishlist app we shipped to the App Store. I built the home screen and implemented product saving and authentication for the Share Extension. [Repository](https://github.com/back-young-company/project-bestwish)
 
-## Awards
-
-- **Best Project** · BestWish, Naeil Learning Camp iOS Bootcamp
-- **3rd Place** · Service Level Project Showcase, Seoul Software Academy (SeSAC)
-
-## Education
+## Education & Awards
 
 - **Naeil Learning Camp** · iOS App Development Bootcamp, Cohort 6 | Mar – Jul 2025
 - **Seoul Software Academy (SeSAC)** · iOS App Developer Debut Course PLUS | Jul 2023 – Jan 2024
 - **Dongyang Mirae University** · Computer Information Engineering | Graduated Feb 2022
+- **Awards** · Best Project for BestWish (Naeil Learning Camp) / 3rd Place at the SeSAC Service Level Project Showcase
